@@ -61,11 +61,11 @@ local screenOn  = true
 local terminal    = "ghostty"
 local fileManager = "thunar"
 local menu        = "wofi --show drun"
-local word        = "/mnt/DATA/DOWNLOAD/wordcraft/target/release/wordcraft"
+local word        = "/mnt/DATA/DOWNLOAD/wordcraft/wordcraft"
 -- local excel       = "/mnt/DATA/DOWNLOAD/gridcraft/target/release/gridcraft"
 local browser     = "brave" 
-local photoshop   = "/mnt/DATA/DOWNLOAD/photocraft/target/release/photocraft"
-local illustrator = "/mnt/DATA/DOWNLOAD/vectorcraft/target/release/vectorcraft"
+local photoshop   = "/mnt/DATA/DOWNLOAD/photocraft/photocraft"
+local illustrator = "/mnt/DATA/DOWNLOAD/vectorcraft/vectorcraft"
 
 -------------------
 ---- AUTOSTART ----
