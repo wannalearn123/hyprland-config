@@ -58,9 +58,9 @@ local screenOn  = true
 ---------------------
 
 -- Set programs that you use
-local terminal    = "ghostty"
+local terminal    = "foot"
 local fileManager = "thunar"
-local menu        = "wofi --show drun"
+local menu        = "fuzzel"
 local word        = "/mnt/DATA/DOWNLOAD/wordcraft/wordcraft"
 -- local excel       = "/mnt/DATA/DOWNLOAD/gridcraft/target/release/gridcraft"
 local browser     = "brave" 
@@ -311,6 +311,7 @@ hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd('grim -g "$(slurp)"'))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("killall waybar || waybar"))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("hyprctl reload"))
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("makoctl dismiss -a"))
 
 -- Utility Apps
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
@@ -324,8 +325,8 @@ hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("flatpak run org.telegram.des
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("flatpak run com.usebottles.bottles"))
 
 -- Browser Shortcut
-hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd(browser .. " youtube.com" ))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd(browser .. " x.com" ))
+hl.bind(mainMod .. " + SHIFT + Y", hl.dsp.exec_cmd(browser .. " youtube.com" ))
+hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(browser .. " x.com" ))
 
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(browser .. " chat.deepseek.com" ))
 hl.bind(mainMod .. " + A + C", hl.dsp.exec_cmd(browser .. " claude.ai" ))
@@ -407,7 +408,7 @@ hl.bind("F8", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true,
 
 -- Requires playerctl
 hl.bind("XF86Poweroff", hl.dsp.exec_cmd([[
-	sh -c 'choice=$(printf "Shutdown\nReboot\nSuspend\nHibernate" | wofi --dmenu --prompt "⏻ Power" --insensitive); case "$choice" in
+	sh -c 'choice=$(printf "Shutdown\nReboot\nSuspend\nHibernate" | fuzzel --dmenu --prompt "⏻ Power" --lines 4 --width 20 --minimal-lines); case "$choice" in
 		Shutdown)  systemctl poweroff;;
 		Reboot)    systemctl reboot;;
 		Suspend)   systemctl suspend;;
