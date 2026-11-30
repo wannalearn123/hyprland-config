@@ -302,7 +302,8 @@ hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + SHIFT + M",
 	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch exit"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + Space", hl.dsp.window.fullscreen({ action = "toggle" }))
+hl.bind(mainMod .. " + Space", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
+hl.bind(mainMod .. " + SHIFT + Space", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + W", hl.dsp.layout("togglesplit")) -- dwindle only
@@ -327,6 +328,7 @@ hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("flatpak run com.usebottles.b
 -- Browser Shortcut
 hl.bind(mainMod .. " + SHIFT + Y", hl.dsp.exec_cmd(browser .. " youtube.com" ))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(browser .. " x.com" ))
+hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(browser .. " dns.local" ))
 
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(browser .. " chat.deepseek.com" ))
 hl.bind(mainMod .. " + A + C", hl.dsp.exec_cmd(browser .. " claude.ai" ))
