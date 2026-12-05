@@ -78,6 +78,7 @@ local illustrator = "/mnt/DATA/DOWNLOAD/vectorcraft/vectorcraft"
 --
 hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar")
+	hl.exec_cmd("mako")
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 	hl.exec_cmd('pkill swaybg; swaybg -i "$HOME/Downloads/Wallpaper 2.jpg"')
