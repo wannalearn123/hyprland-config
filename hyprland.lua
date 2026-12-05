@@ -332,7 +332,7 @@ hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(browser .. " dns.local" ))
 
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(browser .. " chat.deepseek.com" ))
 hl.bind(mainMod .. " + A + C", hl.dsp.exec_cmd(browser .. " claude.ai" ))
-hl.bind(mainMod .. " + A + G", hl.dsp.exec_cmd(browser .. " grok.com" ))
+hl.bind(mainMod .. " + A + G", hl.dsp.exec_cmd(browser .. " gemini.google.com" ))
 hl.bind(mainMod .. " + A + O", hl.dsp.exec_cmd(browser .. " chatgpt.com" ))
 
 -- Move focus with mainMod + arrow keys
