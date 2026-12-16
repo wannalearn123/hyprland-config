@@ -59,7 +59,7 @@ local screenOn  = true
 
 -- Set programs that you use
 local terminal    = "foot"
-local fileManager = "thunar"
+local fileManager = "folio"
 local menu        = "fuzzel"
 local word        = "/mnt/DATA/DOWNLOAD/wordcraft/wordcraft"
 -- local excel       = "/mnt/DATA/DOWNLOAD/gridcraft/target/release/gridcraft"
@@ -332,6 +332,7 @@ hl.bind(mainMod .. " + SHIFT + Y", hl.dsp.exec_cmd(browser .. " youtube.com" ))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(browser .. " x.com" ))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(browser .. " dns.local" ))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(browser .. " web.whatsapp.com" ))
+hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd(browser .. " music.youtube.com" ))
 
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(browser .. " chat.deepseek.com" ))
 hl.bind(mainMod .. " + A + C", hl.dsp.exec_cmd(browser .. " claude.ai" ))
