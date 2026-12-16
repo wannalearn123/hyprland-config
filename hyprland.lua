@@ -311,6 +311,7 @@ hl.bind(mainMod .. " + W", hl.dsp.layout("togglesplit")) -- dwindle only
 hl.bind("Print", hl.dsp.exec_cmd("grim"))
 hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd('grim -g "$(slurp)"'))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("killall waybar || waybar"))
+hl.bind(mainMod .. " + CTRL + C", hl.dsp.exec_cmd("killall swaybg || swaybg -i $HOME/.local/state/omarchy/current/background"))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("hyprctl reload"))
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("makoctl dismiss -a"))
