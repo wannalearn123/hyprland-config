@@ -331,6 +331,7 @@ hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("flatpak run com.usebottles.b
 hl.bind(mainMod .. " + SHIFT + Y", hl.dsp.exec_cmd(browser .. " youtube.com" ))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(browser .. " x.com" ))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(browser .. " dns.local" ))
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(browser .. " notes.local" ))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(browser .. " web.whatsapp.com" ))
 hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd(browser .. " music.youtube.com" ))
 
